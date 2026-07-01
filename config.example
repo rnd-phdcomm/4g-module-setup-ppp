@@ -1,0 +1,13 @@
+# Jio PPP Gateway configuration
+# Copy to /etc/jio-ppp.conf during install
+
+MODEM_USB_ID="2c7c:0901"
+AT_PORT="/dev/ttyUSB0"
+PPP_PEER="jio"
+APN="jionet"
+PING_TARGET="8.8.8.8"
+PING_COUNT="2"
+PING_INTERVAL="30"
+FAIL_LIMIT="3"
+MODEM_WAIT_TIMEOUT="90"
+LOG_FILE="/var/log/jio-ppp.log"

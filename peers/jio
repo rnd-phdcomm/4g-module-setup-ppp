@@ -1,0 +1,17 @@
+/dev/ttyUSB0
+115200
+connect "/usr/sbin/chat -v -f /etc/chatscripts/jio"
+noauth
+defaultroute
+replacedefaultroute
+usepeerdns
+persist
+holdoff 5
+maxfail 0
+hide-password
+ipcp-accept-local
+ipcp-accept-remote
+crtscts
+modem
+lock
+debug

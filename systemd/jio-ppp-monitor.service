@@ -1,0 +1,13 @@
+[Unit]
+Description=Jio PPP Internet Monitor
+After=jio-ppp.service
+Wants=jio-ppp.service
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/jio-ppp-monitor.sh
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

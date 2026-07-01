@@ -1,0 +1,7 @@
+*.log
+*.tmp
+.DS_Store
+__pycache__/
+.env
+.vscode/
+.idea/
